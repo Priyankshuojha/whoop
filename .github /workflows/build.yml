@@ -1,7 +1,7 @@
 name: Build iOS
 on:
-  push:
   workflow_dispatch:
+  push:
     inputs:
       signed: {description: "Signed build + TestFlight", type: boolean, default: false}
 jobs:
