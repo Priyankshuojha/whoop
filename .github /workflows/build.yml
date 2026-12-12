@@ -1,7 +1,7 @@
 name: Build iOS
 on:
-push:
-workflow_dispatch:
+  push:
+  workflow_dispatch:
 jobs:
   unsigned:
     runs-on: macos-26
